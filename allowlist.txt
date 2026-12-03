@@ -1,0 +1,32 @@
+[Adblock Plus 2.0]
+! Title: Raetha Personal Allowlist
+! Expires: 2 days (update frequency)
+!
+! Honey Smart Shopping
+@@||joinhoney.com*$document
+@@||joinhoney.com*$elemhide
+@@||joinhoney.com^
+@@||joinhoney.com^$~third-party
+@@||honey.io^
+!
+! Linux Packages
+@@||pkg.claude-desktop-debian.dev^
+@@||pkgs.netbird.io^
+!
+! Crypto - Algotrader
+@@||api.coingecko.com^
+@@||api.alternative.me^
+@@||alchemy.com^
+@@||llamarpc.com^
+!
+! TrueNAS Connect
+@@||web.truenasconnect.net^
+@@||connect.truenas.com^
+@@||truenas.direct^
+!
+! API / Development
+@@||api.netatmo.com^
+@@||app.netatmo.net^
+@@||api-analytics.zepp.com^
+@@||api.volvocars.com^
+@@||www.wch-ic.com^
